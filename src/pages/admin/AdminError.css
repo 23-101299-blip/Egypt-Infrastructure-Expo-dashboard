@@ -1,0 +1,105 @@
+.error-page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  width: 100vw;
+  background-color: #07090E;
+  padding: 2rem;
+  box-sizing: border-box;
+}
+
+.error-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  max-width: 600px;
+  gap: 1.5rem;
+}
+
+.error-icon-wrapper {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px dashed #374151;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.error-icon-wrapper::before {
+  content: '';
+  position: absolute;
+  top: 10px; left: 10px; right: 10px; bottom: 10px;
+  border-radius: 50%;
+}
+
+.error-icon-wrapper.orange::before {
+  background-color: rgba(255, 91, 20, 0.1);
+}
+.error-icon-wrapper.red::before {
+  background-color: rgba(239, 68, 68, 0.1);
+  border: 2px dashed rgba(239, 68, 68, 0.3);
+}
+
+.error-badge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 20px;
+  border-radius: 100px;
+  font-family: monospace;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.error-badge.orange {
+  color: #FF5B14;
+  border: 1px solid rgba(255, 91, 20, 0.3);
+  background-color: rgba(255, 91, 20, 0.05);
+}
+
+.error-badge.red {
+  color: #ef4444;
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  background-color: rgba(239, 68, 68, 0.05);
+}
+
+.error-code {
+  font-size: 8rem;
+  color: #fff;
+  font-weight: 900;
+  line-height: 1;
+  margin: 0;
+  letter-spacing: -4px;
+}
+
+.error-title {
+  font-size: 1.75rem;
+  color: #fff;
+  font-weight: 700;
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.error-desc {
+  color: #8c9baf;
+  font-size: 15px;
+  line-height: 1.7;
+  margin: 0;
+  max-width: 480px;
+}
+
+.error-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
+.triangle-warning {
+  font-size: 14px;
+}
